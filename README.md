@@ -13,7 +13,7 @@ Explore the **M3** dataset here: [🔗 M3 Dataset on GitHub](https://github.com/
 Key Features:
 - **2,455 multimodal instances**: Each instance consists of a meme image paired with a corresponding post.
 - **8 fine-grained hate categories**: These categories are inspired by UN's definition of hate speech, including **Religion**, **Politics**, **Race**, **Gender**, **Health Status**, **Violence**, **Public Health**, and **International Relations**.
-- **Multi-lingual and multi-platform coverage**: The dataset spans English, Chinese, and Arabic content, ensuring diverse linguistic and cultural representations.
+- **Multi-lingual and multi-platform coverage**: The dataset includes English, Chinese, Arabic, and multilingual content.
 
 ### Structure
 **M3** is organized into the following fields:
@@ -24,7 +24,7 @@ Key Features:
 | post_text | string | Textual content of the post |
 | label | string | Whether the content contains hate speech (hate or normal)|
 | category | list | Category of hate speech (religion, politics, race, gender, health status, violence, public health, international relations)|
-| reason(rationale) | string | Explanation of why the sample is labeled as hate |
+| reason | string | Explanation of why the sample is labeled as hate (rationale) |
 
 ### Statistic
 
@@ -40,7 +40,7 @@ Key Features:
   <img src="img/hate.jpg" width="70%" alt="hate-distribution">
 </p>
 
-- rationales: 1,557 for describing why the meme is hateful. The distribution of single rationale and multiple rationales
+- rationales: 1,557 rationales describing why the meme is hateful. The distribution of single and multiple rationales
 is shown below.
 
 <p align="center">
@@ -61,7 +61,7 @@ Each data entry is represented as a JSON object with the following structure:
 ```
 
 ## 🔎 Evaluation
-Experimental results on the M3 dataset:
+Evaluation results reported in the paper:
 
 ![evaluation](img/evaluation.jpg)
 
@@ -103,7 +103,7 @@ M3/
 If you find our dataset useful, please cite our work:
 
 ```bibtex
-@article{ma2025fortisavqa,
+@article{xing2026m3,
   title={Is AI Ready for Multimodal Hate Speech Detection? A Comprehensive Dataset and Benchmark Evaluation},
   author={Xing, Rui and Chai, Qi and Ma, Jie and Tao, Jing and Wang, Pinghui and Zhang, Shuming and Wang, Xinping and Wang, Hao},
   journal={arXiv preprint arXiv:2603.21686},
