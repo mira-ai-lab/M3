@@ -67,10 +67,19 @@ Evaluation results reported in the paper:
 
 ## 📝 Annotation Interfaces
 
-The annotation interfaces used during dataset construction are available as PDF files:
+The annotation interfaces used during dataset construction are shown below.
 
-- [Binary hate-label annotation interface](img/annotation.pdf)
-- [Fine-grained category annotation interface](img/category-annotation.pdf)
+### Binary Hate-Label Annotation
+
+<p align="center">
+  <img src="img/annotation.jpg" width="90%" alt="Binary hate-label annotation interface">
+</p>
+
+### Fine-Grained Category Annotation
+
+<p align="center">
+  <img src="img/category-annotation.jpg" width="90%" alt="Fine-grained category annotation interface">
+</p>
 
 
 ## 🗂️ Directory Structure
