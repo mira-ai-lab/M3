@@ -65,6 +65,13 @@ Evaluation results reported in the paper:
 
 ![evaluation](img/evaluation.jpg)
 
+## 📝 Annotation Interfaces
+
+The annotation interfaces used during dataset construction are available as PDF files:
+
+- [Binary hate-label annotation interface](img/annotation.pdf)
+- [Fine-grained category annotation interface](img/category-annotation.pdf)
+
 
 ## 🗂️ Directory Structure
 Below is an overview of the main folders in this repository:
